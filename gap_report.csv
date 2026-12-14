@@ -1,0 +1,13 @@
+id,control,csf_function,nis2_area,status,priority
+C03,Supplier security requirements in contracts,Govern,Supply chain security,No,High
+C08,Security awareness training for all staff every year,Protect,Cyber hygiene and training,No,High
+C14,Process to send an early warning to the CSIRT within 24 hours,Respond,Incident reporting,No,High
+C15,Post-incident reviews with lessons learned,Respond,Incident handling,No,High
+C17,Business continuity plan for key services,Recover,Business continuity,No,High
+C02,Cyber risk register reviewed quarterly,Govern,Risk analysis and security policies,Partial,Medium
+C04,Asset inventory of hardware and software,Identify,Asset management,Partial,Medium
+C06,MFA on email and remote access,Protect,Multi-factor authentication,Partial,Medium
+C10,Critical patches applied within 14 days,Protect,Cyber hygiene and training,Partial,Medium
+C13,Written incident response plan,Respond,Incident handling,Partial,Medium
+C16,Offline backups tested every quarter,Recover,Business continuity,Partial,Medium
+C18,Security checks before new software goes live,Protect,Secure acquisition and development,Partial,Medium

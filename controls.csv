@@ -1,0 +1,19 @@
+id,control,csf_function,nis2_area,status
+C01,Information security policy approved by management,GV,Risk analysis and security policies,Yes
+C02,Cyber risk register reviewed quarterly,GV,Risk analysis and security policies,Partial
+C03,Supplier security requirements in contracts,GV,Supply chain security,No
+C04,Asset inventory of hardware and software,ID,Asset management,Partial
+C05,Annual vulnerability scanning of all servers,ID,Effectiveness assessment,Yes
+C06,MFA on email and remote access,PR,Multi-factor authentication,Partial
+C07,Joiner-mover-leaver access process,PR,Access control,Yes
+C08,Security awareness training for all staff every year,PR,Cyber hygiene and training,No
+C09,Encryption of laptops and backups,PR,Cryptography,Yes
+C10,Critical patches applied within 14 days,PR,Cyber hygiene and training,Partial
+C11,Central log collection in a SIEM,DE,Incident handling,Yes
+C12,Alerting on brute-force and suspicious logins,DE,Incident handling,Yes
+C13,Written incident response plan,RS,Incident handling,Partial
+C14,Process to send an early warning to the CSIRT within 24 hours,RS,Incident reporting,No
+C15,Post-incident reviews with lessons learned,RS,Incident handling,No
+C16,Offline backups tested every quarter,RC,Business continuity,Partial
+C17,Business continuity plan for key services,RC,Business continuity,No
+C18,Security checks before new software goes live,PR,Secure acquisition and development,Partial
